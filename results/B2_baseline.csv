@@ -1,0 +1,3 @@
+case_id,code_version,run_utc,case,flux,N,M,h,dt,A,lambda_A,is_ref,L1,mass_drift,TV
+B2-baseline,role5-verification-1.2,2026-12-03 14:02:08,S,Godunov,64,64,0.015625,0.00390625,1.2,0.3,False,0.007375471460056815,0.0,0.7547001670486166
+B2-baseline,role5-verification-1.2,2026-12-03 14:02:08,S,GLF,64,64,0.015625,0.00390625,1.2,0.3,False,0.009245821079783499,2.220446049250313e-16,0.7433802787311359

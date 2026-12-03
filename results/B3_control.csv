@@ -1,0 +1,3 @@
+case_id,code_version,run_utc,case,flux,N,M,is_control,t,x_shock,x_exact,deviation,crossing_status,note
+B3-control,role5-verification-1.2,2026-12-03 14:02:22,J,nonconservative,64,28,True,0.4,0.0,0.2,0.2,ok,shock frozen at x=0 as predicted
+B3-control,role5-verification-1.2,2026-12-03 14:02:22,J,nonconservative,256,104,True,0.4,0.0,0.2,0.2,ok,shock frozen at x=0 as predicted

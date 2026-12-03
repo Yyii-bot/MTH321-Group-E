@@ -1,0 +1,11 @@
+case_id,code_version,run_utc,case,flux,N,M,max_L1,passes
+B5-candidate,role5-verification-1.2,2026-12-03 14:02:23,J,Godunov,64,28,0.009889936288848607,[0.012]
+B5-candidate,role5-verification-1.2,2026-12-03 14:02:23,J,Godunov,128,52,0.00476099608966224,"[0.012, 0.006]"
+B5-candidate,role5-verification-1.2,2026-12-03 14:02:23,J,Godunov,256,104,0.002490720549589661,"[0.012, 0.006, 0.003]"
+B5-candidate,role5-verification-1.2,2026-12-03 14:02:23,J,Godunov,512,208,0.0012453620525291955,"[0.012, 0.006, 0.003]"
+B5-candidate,role5-verification-1.2,2026-12-03 14:02:23,J,Godunov,1024,412,0.0006190776871809172,"[0.012, 0.006, 0.003]"
+B5-candidate,role5-verification-1.2,2026-12-03 14:02:23,J,GLF,64,28,0.030006303588943767,[]
+B5-candidate,role5-verification-1.2,2026-12-03 14:02:23,J,GLF,128,52,0.016040835773125005,[]
+B5-candidate,role5-verification-1.2,2026-12-03 14:02:23,J,GLF,256,104,0.008020417886562502,[0.012]
+B5-candidate,role5-verification-1.2,2026-12-03 14:02:23,J,GLF,512,208,0.004010208943281251,"[0.012, 0.006]"
+B5-candidate,role5-verification-1.2,2026-12-03 14:02:23,J,GLF,1024,412,0.0020119722130548623,"[0.012, 0.006, 0.003]"

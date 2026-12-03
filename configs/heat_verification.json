@@ -1,0 +1,14 @@
+{
+  "code_version": "role5-verification-1.2",
+  "kappa": 1.0,
+  "H1":  {"N": 32, "T": 0.0625, "M": 256, "datum": "sin(pi x)", "note": "smooth baseline, r=0.25"},
+  "H2a": {"N": 16, "T": 0.0625, "M_list": [64, 128, 256, 512, 1024], "note": "separated time refinement, r=1/4..1/64"},
+  "H2b": {"T": 0.0625, "M": 32768, "N_list": [8, 16, 32, 64], "note": "separated space refinement, max FTCS r=1/128"},
+  "H3a": {"N": 64, "modes": [1, 32, 63], "r_list": [0.49, 0.51, 5.0], "steps": 20, "note": "high-frequency stability boundary / CN alternating decay"},
+  "H3b": {"N": 32, "steps": 1, "r_ftcs": [0.5, 0.50060336], "r_be": [0.5, 0.50060336], "r_cn": [0.75, 10.0], "note": "discrete impulse positivity"},
+  "H4":  {"N": 64, "T": 0.0625, "datum": "sin(pi x)+0.4 sin(2 pi x)",
+          "tol_total": 5e-4, "tol_component": 2.5e-4,
+          "M_start": {"FTCS": 2048, "BE": 2048, "CN": 32},
+          "check_times": [0.015625, 0.03125, 0.0625],
+          "note": "matched-error fair timing, interleaved >=7 reps"}
+}

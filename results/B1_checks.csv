@@ -1,0 +1,14 @@
+case_id,code_version,run_utc,method,a,b,expected,measured,passed,check
+B1-flux,role5-verification-1.2,2026-12-03 14:02:08,Godunov,1.0,0.0,0.5,0.5,True,
+B1-flux,role5-verification-1.2,2026-12-03 14:02:08,Godunov,1.0,-1.0,0.5,0.5,True,
+B1-flux,role5-verification-1.2,2026-12-03 14:02:08,Godunov,-1.0,1.0,0.0,0.0,True,
+B1-flux,role5-verification-1.2,2026-12-03 14:02:08,Godunov,-1.0,-0.5,0.125,0.125,True,
+B1-flux,role5-verification-1.2,2026-12-03 14:02:08,GLF,-1.0,1.0,-0.5,-0.5,True,
+B1-const,role5-verification-1.2,2026-12-03 14:02:08,Godunov,,,0.0,0.0,True,periodic constant 0.7
+B1-const,role5-verification-1.2,2026-12-03 14:02:08,Godunov,,,0.0,0.0,True,ghost-matched constant 1.0
+B1-step,role5-verification-1.2,2026-12-03 14:02:08,Godunov,,,1.0,1.0,True,left neighbour
+B1-step,role5-verification-1.2,2026-12-03 14:02:08,Godunov,,,0.25,0.25,True,right neighbour
+B1-mass,role5-verification-1.2,2026-12-03 14:02:08,Godunov,,,0.0,0.0,True,M_1 - M_0 + dt(F_R - F_L)
+B1-step,role5-verification-1.2,2026-12-03 14:02:08,GLF,,,0.875,0.875,True,left neighbour
+B1-step,role5-verification-1.2,2026-12-03 14:02:08,GLF,,,0.375,0.375,True,right neighbour
+B1-mass,role5-verification-1.2,2026-12-03 14:02:08,GLF,,,0.0,0.0,True,M_1 - M_0 + dt(F_R - F_L)

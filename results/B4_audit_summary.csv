@@ -1,0 +1,13 @@
+case_id,code_version,run_utc,case,flux,N,M,worst_mass_residual,mass_ok,min_excess,max_excess,tv_excess,extrema_tv_ok,entropy_pos_max,entropy_ok
+B4-audit,role5-verification-1.2,2026-12-03 14:02:23,R,Godunov,64,28,3.469446951953614e-17,True,0.0,0.0,0.0,True,2.671474153004283e-16,True
+B4-audit,role5-verification-1.2,2026-12-03 14:02:23,R,GLF,64,28,5.551115123125783e-17,True,0.0,0.0,0.0,True,2.671474153004283e-16,True
+B4-audit,role5-verification-1.2,2026-12-03 14:02:23,R,Godunov,128,52,3.8163916471489756e-17,True,0.0,0.0,0.0,True,2.7332736768359567e-16,True
+B4-audit,role5-verification-1.2,2026-12-03 14:02:23,R,GLF,128,52,5.551115123125783e-17,True,0.0,0.0,0.0,True,2.740863092043355e-16,True
+B4-audit,role5-verification-1.2,2026-12-03 14:02:23,R,Godunov,256,104,2.220446049250313e-16,True,0.0,0.0,0.0,True,2.740863092043355e-16,True
+B4-audit,role5-verification-1.2,2026-12-03 14:02:23,R,GLF,256,104,2.220446049250313e-16,True,0.0,0.0,0.0,True,2.740863092043355e-16,True
+B4-audit,role5-verification-1.2,2026-12-03 14:02:23,R,Godunov,512,208,1.1102230246251565e-16,True,0.0,0.0,4.440892098500626e-16,True,2.740863092043355e-16,True
+B4-audit,role5-verification-1.2,2026-12-03 14:02:23,R,GLF,512,208,2.220446049250313e-16,True,0.0,0.0,0.0,True,2.740863092043355e-16,True
+B4-audit,role5-verification-1.2,2026-12-03 14:02:23,S,Godunov,64,64,2.220446049250313e-16,True,0.0,0.0,0.0,True,,
+B4-audit,role5-verification-1.2,2026-12-03 14:02:23,J,Godunov,128,52,2.220446049250313e-16,True,0.0,0.0,2.220446049250313e-16,True,,
+B4-audit,role5-verification-1.2,2026-12-03 14:02:23,S,GLF,64,64,2.220446049250313e-16,True,0.0,0.0,0.0,True,,
+B4-audit,role5-verification-1.2,2026-12-03 14:02:23,J,GLF,128,52,2.220446049250313e-16,True,0.0,0.0,0.0,True,,

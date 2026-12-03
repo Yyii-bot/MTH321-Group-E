@@ -1,0 +1,24 @@
+{
+  "code_version": "role5-verification-1.2",
+  "cases": {
+    "S": {"domain": [0.0, 1.0], "u0": "1 + 0.2 sin(2 pi x)", "T": 0.25, "A": 1.2, "boundary": "periodic"},
+    "J": {"domain": [-1.0, 1.0], "uL": 1.0, "uR": 0.0, "x0": 0.0, "T": 0.4, "A": 1.0, "boundary": "ghost (1, 0)"},
+    "R": {"domain": [-1.0, 1.0], "uL": -1.0, "uR": 1.0, "x0": 0.0, "T": 0.4, "A": 1.0, "boundary": "ghost (-1, 1)"}
+  },
+  "cfl": "lambda * A <= 0.5 (sufficient monotonicity bound, enforced in solver)",
+  "B1": {"note": "unit-test gate: flux branch hand values, constant preservation, one-step jump, mass budget"},
+  "B2": {"case": "S", "baseline": {"N": 64, "M": 64},
+         "time": {"N": 64, "M_list": [64, 128, 256, 512, 1024], "ref": "RK4 same flux, M = 16N = 1024",
+                  "ref_check": "||RK4(8N) - RK4(16N)||_1 < 1% of smallest reported time error"},
+         "space": {"N_list": [64, 128, 256, 512], "M_per_N": 8, "ref": "RK4 same flux, M = 16N",
+                   "accept": "time/space <= 5%; fine-end order in [0.85, 1.15]"}},
+  "B3": {"case": "J", "N_list": [64, 128, 256, 512], "M_rule": "4*ceil(0.1*N)", "times": [0.1, 0.2, 0.3, 0.4],
+         "accept": "|x_h - x_s| <= 2h; N>=256: |s_fit - 0.5| <= 0.02; finest max L1 < coarsest",
+         "negative_control": "nonconservative FE on same aligned jump; shock freezes at x = 0"},
+  "B4": {"case": "R", "same_grids_as": "B3", "entropy_levels": [-0.5, 0.0, 0.5],
+         "accept": "max positive entropy residual <= 1e-11; mass budget residual <= 1e-11 * scale; extrema/TV excess <= 1e-11 * scale",
+         "ramp_probe_x": [-0.2, 0.0, 0.2]},
+  "B5": {"case": "J", "targets": [0.012, 0.006, 0.003], "N_list": [64, 128, 256, 512, 1024],
+         "metric": "max L1 over the four observation times",
+         "timing": "shared fair protocol: warmup, >=7 interleaved reps, median + IQR"}
+}
