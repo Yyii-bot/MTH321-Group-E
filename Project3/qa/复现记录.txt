@@ -1,0 +1,10 @@
+第三版复现记录（严格对齐《Project 3 代码实现与实验设计任务清单》）
+环境：干净独立虚拟环境 .venv，严格按 requirements.txt 安装（Python 3.14, numpy 2.5.5, scipy 1.18.1, matplotlib 3.11.2, pytest 9.2.0，float64，单线程 BLAS/OMP）。
+主入口复现命令：python -m project3 all --out results
+兼容入口独立重跑：python run.py all --out /tmp/project3_repro_check
+跨次对比命令：python -m project3 compare results /tmp/project3_repro_check
+源程序与配置 SHA-256：2a9e51a834200ce27a7d6a567009c749cbbb70e9059c6f68bab5f9e7a82d0620
+单元测试：60 passed (tests/ 全绿，含主求解器 AST 隔离门禁、LAPACK+Thomas 双后端后向残差与 H4/B3-B5 审计测试)
+数值验收：79 项基线验收（results/acceptance.csv）、41 项扩展验收（results/supplement_acceptance.csv）、129 项独立原始数据复算（results/raw_audit.csv，覆盖 H4 与 B3-B5）全部通过。
+独立复现比对：PASS: 33 tables, 763660 matching non-timing fields.
+篡改注入测试（qa/challenge_audit.py）：4 份故意破坏副本（H4 中位耗时、B4 边界通量、B3 激波速度、B5 误差目标）全部按预期拒绝，结果见 qa/challenge_results.csv。

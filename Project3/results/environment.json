@@ -1,0 +1,26 @@
+{
+  "task": "all",
+  "started_utc": "2026-12-04T07:47:03.395072+00:00",
+  "status": "complete",
+  "python": "3.14.8",
+  "platform": "macOS-26.6.2-arm64-arm-64bit-Mach-O",
+  "cpu": "arm",
+  "dtype": "float64",
+  "threads": 1,
+  "thread_env": {
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1",
+    "BLIS_NUM_THREADS": "1",
+    "VECLIB_MAXIMUM_THREADS": "1",
+    "NUMEXPR_NUM_THREADS": "1"
+  },
+  "source_sha256": "2a9e51a834200ce27a7d6a567009c749cbbb70e9059c6f68bab5f9e7a82d0620",
+  "packages": {
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "matplotlib": "3.11.2",
+    "pytest": "9.2.0"
+  },
+  "finished_utc": "2026-12-04T07:47:36.177565+00:00"
+}

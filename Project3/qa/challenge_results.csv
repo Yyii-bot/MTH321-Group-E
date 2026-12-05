@@ -1,0 +1,5 @@
+alteration,source,outcome,failed_checks,first_failed_check
+H4: tampered median solve time,heat_h4.csv,rejected,1,"H4 reconstructed batch, median and IQR"
+B4: incorrect saved boundary flux,b4_audit_steps.csv,rejected,2,B4 boundary flux and reported mass budget
+B3: wrong published shock speed,b3_fits.csv,rejected,1,B3 terminal profile and four-point fit
+B5: missing accuracy target,b5_selected.csv,rejected,1,B5 complete inputs

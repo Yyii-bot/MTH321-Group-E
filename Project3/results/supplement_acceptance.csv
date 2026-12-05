@@ -1,0 +1,42 @@
+﻿check,observed,maximum,passed,source
+Thomas manufactured matrix / RHS cover,0,0,True,linear_manufactured.csv
+All matrix sizes and sources,False,0,True,linear_manufactured.csv
+Thomas normalized backward error,2.214908777307045e-16,1e-12,True,linear_manufactured.csv
+Thomas recovery of known solutions,2.2426505097428162e-14,1e-10,True,linear_manufactured.csv
+Implicit trajectory sample count,0,0,True,linear_trajectories.csv
+backend_linf,1.9317880628477724e-14,1e-11,True,linear_trajectories.csv
+thomas_modal_linf,2.4424906541753444e-14,1e-11,True,linear_trajectories.csv
+lapack_modal_linf,1.554312234475219e-14,1e-11,True,linear_trajectories.csv
+H5 N=8 threshold vs eigenspectrum,6.5503158452884236e-15,5e-12,True,heat_threshold.csv
+H5 N=8 positivity,9.092726571680032e-14,5e-12,True,heat_threshold.csv
+H5 N=16 threshold vs eigenspectrum,8.149037000748649e-14,5e-12,True,heat_threshold.csv
+H5 N=16 positivity,9.092726571680032e-14,5e-12,True,heat_threshold.csv
+H5 N=32 threshold vs eigenspectrum,7.260858581048524e-14,5e-12,True,heat_threshold.csv
+H5 N=32 positivity,9.092726571680032e-14,5e-12,True,heat_threshold.csv
+H5 N=64 threshold vs eigenspectrum,5.861977570020827e-14,5e-12,True,heat_threshold.csv
+H5 N=64 positivity,9.092726571680032e-14,5e-12,True,heat_threshold.csv
+H5 N=128 threshold vs eigenspectrum,7.982503547054876e-14,5e-12,True,heat_threshold.csv
+H5 N=128 positivity,9.092726571680032e-14,5e-12,True,heat_threshold.csv
+H5 probes missing or rejected,0,0,True,heat_threshold_probes.csv
+B6 7 states x 2 methods x 3 meshes,0,0,True,riemann_suite.csv
+B6 max_mass_residual,3.7470027081099033e-16,1e-11,True,riemann_suite.csv
+B6 max_tv_increase,4.440892098500626e-16,1e-11,True,riemann_suite.csv
+B6 max_extrema_excess,2.7755575615628914e-17,1e-11,True,riemann_suite.csv
+B6 shock_right Godunov fitted speed,0.00033690149585602347,0.055,True,riemann_suite.csv
+B6 shock_right GLF fitted speed,0.0014637248666360958,0.055,True,riemann_suite.csv
+B6 shock_left Godunov fitted speed,0.00033690149585602347,0.055,True,riemann_suite.csv
+B6 shock_left GLF fitted speed,0.0014637248666361513,0.055,True,riemann_suite.csv
+B6 shock_mixed_left Godunov fitted speed,0.001331869842358946,0.055,True,riemann_suite.csv
+B6 shock_mixed_left GLF fitted speed,0.000369911120059796,0.055,True,riemann_suite.csv
+B6 shock_stationary Godunov fitted speed,0.0,0.055,True,riemann_suite.csv
+B6 shock_stationary GLF fitted speed,1.4272296115660747e-06,0.055,True,riemann_suite.csv
+B6 fan_right Godunov fitted speed,0.006683098855473191,0.055,True,riemann_suite.csv
+B6 fan_right GLF fitted speed,0.004814766599647413,0.055,True,riemann_suite.csv
+B6 fan_left Godunov fitted speed,0.007095860296597478,0.055,True,riemann_suite.csv
+B6 fan_left GLF fitted speed,0.0046333440282188,0.055,True,riemann_suite.csv
+B6 fan_transonic Godunov fitted speed,0.0163905405964431,0.055,True,riemann_suite.csv
+B6 fan_transonic GLF fitted speed,0.002208516984059078,0.055,True,riemann_suite.csv
+stationary_expansion RH defect,0.0,1e-13,True,entropy_counterexample.csv
+stationary_expansion quadratic entropy defect vs theory,0.0,1e-13,True,entropy_counterexample.csv
+stationary_compression RH defect,0.0,1e-13,True,entropy_counterexample.csv
+stationary_compression quadratic entropy defect vs theory,0.0,1e-13,True,entropy_counterexample.csv

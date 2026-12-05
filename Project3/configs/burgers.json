@@ -1,0 +1,56 @@
+{
+  "S_final_time": 0.25,
+  "J_R_final_time": 0.4,
+  "cases": {
+    "S": {
+      "domain": [0.0, 1.0],
+      "boundary": "periodic",
+      "A": 1.2,
+      "T": 0.25
+    },
+    "J": {
+      "domain": [-1.0, 1.0],
+      "boundary": "ghost",
+      "ghost": [1.0, 0.0],
+      "A": 1.0,
+      "T": 0.4
+    },
+    "R": {
+      "domain": [-1.0, 1.0],
+      "boundary": "ghost",
+      "ghost": [-1.0, 1.0],
+      "A": 1.0,
+      "T": 0.4
+    }
+  },
+  "refinement_N": [64, 128, 256, 512],
+  "B1": {
+    "case_id": "B1",
+    "cfl_step": 0.5
+  },
+  "B2": {
+    "case_id": "B2",
+    "baseline_N": 64,
+    "baseline_M": 64,
+    "time_N": 64,
+    "time_M": [64, 128, 256, 512, 1024],
+    "space_M_per_N": 8,
+    "max_rk4_ref_ratio": 0.01,
+    "max_time_space_ratio": 0.05
+  },
+  "B3": {
+    "case_id": "B3",
+    "negative_control_N": 256
+  },
+  "B4": {
+    "case_id": "B4",
+    "sample_x": [-0.2, 0.0, 0.2],
+    "entropy_k": [-0.5, 0.0, 0.5]
+  },
+  "B5": {
+    "case_id": "B5",
+    "first_N": 64,
+    "last_prescribed_N": 1024,
+    "targets": [0.012, 0.006, 0.003]
+  }
+}

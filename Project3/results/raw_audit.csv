@@ -1,0 +1,130 @@
+﻿check,group,observed,criterion,passed,source
+"H4 reconstructed batch, median and IQR",FTCS,0.0,max discrepancy <= 1e-12 s,True,heat_h4_batches.csv heat_h4_samples.csv heat_h4.csv
+"H4 reconstructed batch, median and IQR",BE,0.0,max discrepancy <= 1e-12 s,True,heat_h4_batches.csv heat_h4_samples.csv heat_h4.csv
+"H4 reconstructed batch, median and IQR",CN,0.0,max discrepancy <= 1e-12 s,True,heat_h4_batches.csv heat_h4_samples.csv heat_h4.csv
+B3 terminal profile and four-point fit,GLF N=128,1.1102230246251565e-16,max discrepancy <= 1e-11,True,b3_profiles.csv b3_shocks.csv b3_fits.csv
+B3 terminal profile and four-point fit,GLF N=256,2.220446049250313e-16,max discrepancy <= 1e-11,True,b3_profiles.csv b3_shocks.csv b3_fits.csv
+B3 shock speed,GLF N=256,0.49970221621210453,0.48 <= speed <= 0.52,True,b3_profiles.csv b3_shocks.csv b3_fits.csv
+B3 terminal profile and four-point fit,GLF N=512,1.1102230246251565e-16,max discrepancy <= 1e-11,True,b3_profiles.csv b3_shocks.csv b3_fits.csv
+B3 shock speed,GLF N=512,0.49987697693032285,0.48 <= speed <= 0.52,True,b3_profiles.csv b3_shocks.csv b3_fits.csv
+B3 terminal profile and four-point fit,GLF N=64,5.551115123125783e-17,max discrepancy <= 1e-11,True,b3_profiles.csv b3_shocks.csv b3_fits.csv
+B3 terminal profile and four-point fit,Godunov N=128,1.3769367590565906e-17,max discrepancy <= 1e-11,True,b3_profiles.csv b3_shocks.csv b3_fits.csv
+B3 terminal profile and four-point fit,Godunov N=256,1.1102230246251565e-16,max discrepancy <= 1e-11,True,b3_profiles.csv b3_shocks.csv b3_fits.csv
+B3 shock speed,Godunov N=256,0.5006762718820246,0.48 <= speed <= 0.52,True,b3_profiles.csv b3_shocks.csv b3_fits.csv
+B3 terminal profile and four-point fit,Godunov N=512,5.551115123125783e-17,max discrepancy <= 1e-11,True,b3_profiles.csv b3_shocks.csv b3_fits.csv
+B3 shock speed,Godunov N=512,0.4991132754627031,0.48 <= speed <= 0.52,True,b3_profiles.csv b3_shocks.csv b3_fits.csv
+B3 terminal profile and four-point fit,Godunov N=64,5.551115123125783e-17,max discrepancy <= 1e-11,True,b3_profiles.csv b3_shocks.csv b3_fits.csv
+B3 terminal profile and four-point fit,nonconservative N=256,0.0,max discrepancy <= 1e-11,True,b3_profiles.csv b3_shocks.csv b3_fits.csv
+B3 frozen control,nonconservative N=256,0.0,absolute speed <= 1e-12,True,b3_profiles.csv b3_shocks.csv b3_fits.csv
+B4 boundary flux and reported mass budget,J GLF N=128 M=52,0.0,max discrepancy <= 1e-11,True,b4_audit_steps.csv b4_audit_summary.csv
+B4 reconstructed normalized mass residual,J GLF N=128 M=52,2.220446049250313e-16,max residual/scale <= 1e-11,True,b4_audit_steps.csv b4_audit_summary.csv
+B4 physical mass,J GLF N=128 M=52,2.220446049250313e-16,max error <= 1e-11,True,b4_audit_steps.csv b4_audit_summary.csv
+B4 boundary flux and reported mass budget,J GLF N=256 M=104,0.0,max discrepancy <= 1e-11,True,b4_audit_steps.csv b4_audit_summary.csv
+B4 reconstructed normalized mass residual,J GLF N=256 M=104,2.220446049250313e-16,max residual/scale <= 1e-11,True,b4_audit_steps.csv b4_audit_summary.csv
+B4 physical mass,J GLF N=256 M=104,2.220446049250313e-16,max error <= 1e-11,True,b4_audit_steps.csv b4_audit_summary.csv
+B4 boundary flux and reported mass budget,J GLF N=512 M=208,0.0,max discrepancy <= 1e-11,True,b4_audit_steps.csv b4_audit_summary.csv
+B4 reconstructed normalized mass residual,J GLF N=512 M=208,1.700029006457271e-16,max residual/scale <= 1e-11,True,b4_audit_steps.csv b4_audit_summary.csv
+B4 physical mass,J GLF N=512 M=208,6.661338147750939e-16,max error <= 1e-11,True,b4_audit_steps.csv b4_audit_summary.csv
+B4 boundary flux and reported mass budget,J GLF N=64 M=28,0.0,max discrepancy <= 1e-11,True,b4_audit_steps.csv b4_audit_summary.csv
+B4 reconstructed normalized mass residual,J GLF N=64 M=28,2.636779683484747e-16,max residual/scale <= 1e-11,True,b4_audit_steps.csv b4_audit_summary.csv
+B4 physical mass,J GLF N=64 M=28,2.220446049250313e-16,max error <= 1e-11,True,b4_audit_steps.csv b4_audit_summary.csv
+B4 boundary flux and reported mass budget,J Godunov N=128 M=52,0.0,max discrepancy <= 1e-11,True,b4_audit_steps.csv b4_audit_summary.csv
+B4 reconstructed normalized mass residual,J Godunov N=128 M=52,2.220446049250313e-16,max residual/scale <= 1e-11,True,b4_audit_steps.csv b4_audit_summary.csv
+B4 physical mass,J Godunov N=128 M=52,2.220446049250313e-16,max error <= 1e-11,True,b4_audit_steps.csv b4_audit_summary.csv
+B4 boundary flux and reported mass budget,J Godunov N=256 M=104,0.0,max discrepancy <= 1e-11,True,b4_audit_steps.csv b4_audit_summary.csv
+B4 reconstructed normalized mass residual,J Godunov N=256 M=104,4.440892098500626e-16,max residual/scale <= 1e-11,True,b4_audit_steps.csv b4_audit_summary.csv
+B4 physical mass,J Godunov N=256 M=104,2.220446049250313e-16,max error <= 1e-11,True,b4_audit_steps.csv b4_audit_summary.csv
+B4 boundary flux and reported mass budget,J Godunov N=512 M=208,0.0,max discrepancy <= 1e-11,True,b4_audit_steps.csv b4_audit_summary.csv
+B4 reconstructed normalized mass residual,J Godunov N=512 M=208,3.3306690738754696e-16,max residual/scale <= 1e-11,True,b4_audit_steps.csv b4_audit_summary.csv
+B4 physical mass,J Godunov N=512 M=208,4.440892098500626e-16,max error <= 1e-11,True,b4_audit_steps.csv b4_audit_summary.csv
+B4 boundary flux and reported mass budget,J Godunov N=64 M=28,0.0,max discrepancy <= 1e-11,True,b4_audit_steps.csv b4_audit_summary.csv
+B4 reconstructed normalized mass residual,J Godunov N=64 M=28,2.220446049250313e-16,max residual/scale <= 1e-11,True,b4_audit_steps.csv b4_audit_summary.csv
+B4 physical mass,J Godunov N=64 M=28,2.220446049250313e-16,max error <= 1e-11,True,b4_audit_steps.csv b4_audit_summary.csv
+B4 boundary flux and reported mass budget,R GLF N=128 M=52,0.0,max discrepancy <= 1e-11,True,b4_audit_steps.csv b4_audit_summary.csv
+B4 reconstructed normalized mass residual,R GLF N=128 M=52,2.7755575615628914e-17,max residual/scale <= 1e-11,True,b4_audit_steps.csv b4_audit_summary.csv
+B4 physical mass,R GLF N=128 M=52,5.551115123125783e-17,max error <= 1e-11,True,b4_audit_steps.csv b4_audit_summary.csv
+B4 boundary flux and reported mass budget,R GLF N=256 M=104,0.0,max discrepancy <= 1e-11,True,b4_audit_steps.csv b4_audit_summary.csv
+B4 reconstructed normalized mass residual,R GLF N=256 M=104,1.1102230246251565e-16,max residual/scale <= 1e-11,True,b4_audit_steps.csv b4_audit_summary.csv
+B4 physical mass,R GLF N=256 M=104,2.220446049250313e-16,max error <= 1e-11,True,b4_audit_steps.csv b4_audit_summary.csv
+B4 boundary flux and reported mass budget,R GLF N=512 M=208,0.0,max discrepancy <= 1e-11,True,b4_audit_steps.csv b4_audit_summary.csv
+B4 reconstructed normalized mass residual,R GLF N=512 M=208,1.1102230246251565e-16,max residual/scale <= 1e-11,True,b4_audit_steps.csv b4_audit_summary.csv
+B4 physical mass,R GLF N=512 M=208,2.220446049250313e-16,max error <= 1e-11,True,b4_audit_steps.csv b4_audit_summary.csv
+B4 boundary flux and reported mass budget,R GLF N=64 M=28,0.0,max discrepancy <= 1e-11,True,b4_audit_steps.csv b4_audit_summary.csv
+B4 reconstructed normalized mass residual,R GLF N=64 M=28,2.7755575615628914e-17,max residual/scale <= 1e-11,True,b4_audit_steps.csv b4_audit_summary.csv
+B4 physical mass,R GLF N=64 M=28,5.551115123125783e-17,max error <= 1e-11,True,b4_audit_steps.csv b4_audit_summary.csv
+B4 boundary flux and reported mass budget,R Godunov N=128 M=52,0.0,max discrepancy <= 1e-11,True,b4_audit_steps.csv b4_audit_summary.csv
+B4 reconstructed normalized mass residual,R Godunov N=128 M=52,1.9081958235744878e-17,max residual/scale <= 1e-11,True,b4_audit_steps.csv b4_audit_summary.csv
+B4 physical mass,R Godunov N=128 M=52,3.8163916471489756e-17,max error <= 1e-11,True,b4_audit_steps.csv b4_audit_summary.csv
+B4 boundary flux and reported mass budget,R Godunov N=256 M=104,0.0,max discrepancy <= 1e-11,True,b4_audit_steps.csv b4_audit_summary.csv
+B4 reconstructed normalized mass residual,R Godunov N=256 M=104,1.1102230246251565e-16,max residual/scale <= 1e-11,True,b4_audit_steps.csv b4_audit_summary.csv
+B4 physical mass,R Godunov N=256 M=104,2.220446049250313e-16,max error <= 1e-11,True,b4_audit_steps.csv b4_audit_summary.csv
+B4 boundary flux and reported mass budget,R Godunov N=512 M=208,0.0,max discrepancy <= 1e-11,True,b4_audit_steps.csv b4_audit_summary.csv
+B4 reconstructed normalized mass residual,R Godunov N=512 M=208,5.551115123125783e-17,max residual/scale <= 1e-11,True,b4_audit_steps.csv b4_audit_summary.csv
+B4 physical mass,R Godunov N=512 M=208,1.1102230246251565e-16,max error <= 1e-11,True,b4_audit_steps.csv b4_audit_summary.csv
+B4 boundary flux and reported mass budget,R Godunov N=64 M=28,0.0,max discrepancy <= 1e-11,True,b4_audit_steps.csv b4_audit_summary.csv
+B4 reconstructed normalized mass residual,R Godunov N=64 M=28,1.734723475976807e-17,max residual/scale <= 1e-11,True,b4_audit_steps.csv b4_audit_summary.csv
+B4 physical mass,R Godunov N=64 M=28,3.469446951953614e-17,max error <= 1e-11,True,b4_audit_steps.csv b4_audit_summary.csv
+B4 boundary flux and reported mass budget,S GLF N=128 M=1024,0.0,max discrepancy <= 1e-11,True,b4_audit_steps.csv b4_audit_summary.csv
+B4 reconstructed normalized mass residual,S GLF N=128 M=1024,3.3306690738754696e-16,max residual/scale <= 1e-11,True,b4_audit_steps.csv b4_audit_summary.csv
+B4 physical mass,S GLF N=128 M=1024,3.3306690738754696e-16,max error <= 1e-11,True,b4_audit_steps.csv b4_audit_summary.csv
+B4 boundary flux and reported mass budget,S GLF N=256 M=2048,0.0,max discrepancy <= 1e-11,True,b4_audit_steps.csv b4_audit_summary.csv
+B4 reconstructed normalized mass residual,S GLF N=256 M=2048,2.220446049250313e-16,max residual/scale <= 1e-11,True,b4_audit_steps.csv b4_audit_summary.csv
+B4 physical mass,S GLF N=256 M=2048,2.220446049250313e-16,max error <= 1e-11,True,b4_audit_steps.csv b4_audit_summary.csv
+B4 boundary flux and reported mass budget,S GLF N=512 M=4096,0.0,max discrepancy <= 1e-11,True,b4_audit_steps.csv b4_audit_summary.csv
+B4 reconstructed normalized mass residual,S GLF N=512 M=4096,4.440892098500626e-16,max residual/scale <= 1e-11,True,b4_audit_steps.csv b4_audit_summary.csv
+B4 physical mass,S GLF N=512 M=4096,4.440892098500626e-16,max error <= 1e-11,True,b4_audit_steps.csv b4_audit_summary.csv
+B4 boundary flux and reported mass budget,S GLF N=64 M=1024,0.0,max discrepancy <= 1e-11,True,b4_audit_steps.csv b4_audit_summary.csv
+B4 reconstructed normalized mass residual,S GLF N=64 M=1024,2.220446049250313e-16,max residual/scale <= 1e-11,True,b4_audit_steps.csv b4_audit_summary.csv
+B4 physical mass,S GLF N=64 M=1024,2.220446049250313e-16,max error <= 1e-11,True,b4_audit_steps.csv b4_audit_summary.csv
+B4 boundary flux and reported mass budget,S GLF N=64 M=128,0.0,max discrepancy <= 1e-11,True,b4_audit_steps.csv b4_audit_summary.csv
+B4 reconstructed normalized mass residual,S GLF N=64 M=128,1.1102230246251565e-16,max residual/scale <= 1e-11,True,b4_audit_steps.csv b4_audit_summary.csv
+B4 physical mass,S GLF N=64 M=128,1.1102230246251565e-16,max error <= 1e-11,True,b4_audit_steps.csv b4_audit_summary.csv
+B4 boundary flux and reported mass budget,S GLF N=64 M=256,0.0,max discrepancy <= 1e-11,True,b4_audit_steps.csv b4_audit_summary.csv
+B4 reconstructed normalized mass residual,S GLF N=64 M=256,2.220446049250313e-16,max residual/scale <= 1e-11,True,b4_audit_steps.csv b4_audit_summary.csv
+B4 physical mass,S GLF N=64 M=256,2.220446049250313e-16,max error <= 1e-11,True,b4_audit_steps.csv b4_audit_summary.csv
+B4 boundary flux and reported mass budget,S GLF N=64 M=512,0.0,max discrepancy <= 1e-11,True,b4_audit_steps.csv b4_audit_summary.csv
+B4 reconstructed normalized mass residual,S GLF N=64 M=512,2.220446049250313e-16,max residual/scale <= 1e-11,True,b4_audit_steps.csv b4_audit_summary.csv
+B4 physical mass,S GLF N=64 M=512,2.220446049250313e-16,max error <= 1e-11,True,b4_audit_steps.csv b4_audit_summary.csv
+B4 boundary flux and reported mass budget,S GLF N=64 M=64,0.0,max discrepancy <= 1e-11,True,b4_audit_steps.csv b4_audit_summary.csv
+B4 reconstructed normalized mass residual,S GLF N=64 M=64,2.220446049250313e-16,max residual/scale <= 1e-11,True,b4_audit_steps.csv b4_audit_summary.csv
+B4 physical mass,S GLF N=64 M=64,2.220446049250313e-16,max error <= 1e-11,True,b4_audit_steps.csv b4_audit_summary.csv
+B4 boundary flux and reported mass budget,S Godunov N=128 M=1024,0.0,max discrepancy <= 1e-11,True,b4_audit_steps.csv b4_audit_summary.csv
+B4 reconstructed normalized mass residual,S Godunov N=128 M=1024,4.440892098500626e-16,max residual/scale <= 1e-11,True,b4_audit_steps.csv b4_audit_summary.csv
+B4 physical mass,S Godunov N=128 M=1024,4.440892098500626e-16,max error <= 1e-11,True,b4_audit_steps.csv b4_audit_summary.csv
+B4 boundary flux and reported mass budget,S Godunov N=256 M=2048,0.0,max discrepancy <= 1e-11,True,b4_audit_steps.csv b4_audit_summary.csv
+B4 reconstructed normalized mass residual,S Godunov N=256 M=2048,2.220446049250313e-16,max residual/scale <= 1e-11,True,b4_audit_steps.csv b4_audit_summary.csv
+B4 physical mass,S Godunov N=256 M=2048,2.220446049250313e-16,max error <= 1e-11,True,b4_audit_steps.csv b4_audit_summary.csv
+B4 boundary flux and reported mass budget,S Godunov N=512 M=4096,0.0,max discrepancy <= 1e-11,True,b4_audit_steps.csv b4_audit_summary.csv
+B4 reconstructed normalized mass residual,S Godunov N=512 M=4096,4.440892098500626e-16,max residual/scale <= 1e-11,True,b4_audit_steps.csv b4_audit_summary.csv
+B4 physical mass,S Godunov N=512 M=4096,4.440892098500626e-16,max error <= 1e-11,True,b4_audit_steps.csv b4_audit_summary.csv
+B4 boundary flux and reported mass budget,S Godunov N=64 M=1024,0.0,max discrepancy <= 1e-11,True,b4_audit_steps.csv b4_audit_summary.csv
+B4 reconstructed normalized mass residual,S Godunov N=64 M=1024,4.440892098500626e-16,max residual/scale <= 1e-11,True,b4_audit_steps.csv b4_audit_summary.csv
+B4 physical mass,S Godunov N=64 M=1024,4.440892098500626e-16,max error <= 1e-11,True,b4_audit_steps.csv b4_audit_summary.csv
+B4 boundary flux and reported mass budget,S Godunov N=64 M=128,0.0,max discrepancy <= 1e-11,True,b4_audit_steps.csv b4_audit_summary.csv
+B4 reconstructed normalized mass residual,S Godunov N=64 M=128,2.220446049250313e-16,max residual/scale <= 1e-11,True,b4_audit_steps.csv b4_audit_summary.csv
+B4 physical mass,S Godunov N=64 M=128,2.220446049250313e-16,max error <= 1e-11,True,b4_audit_steps.csv b4_audit_summary.csv
+B4 boundary flux and reported mass budget,S Godunov N=64 M=256,0.0,max discrepancy <= 1e-11,True,b4_audit_steps.csv b4_audit_summary.csv
+B4 reconstructed normalized mass residual,S Godunov N=64 M=256,2.220446049250313e-16,max residual/scale <= 1e-11,True,b4_audit_steps.csv b4_audit_summary.csv
+B4 physical mass,S Godunov N=64 M=256,2.220446049250313e-16,max error <= 1e-11,True,b4_audit_steps.csv b4_audit_summary.csv
+B4 boundary flux and reported mass budget,S Godunov N=64 M=512,0.0,max discrepancy <= 1e-11,True,b4_audit_steps.csv b4_audit_summary.csv
+B4 reconstructed normalized mass residual,S Godunov N=64 M=512,2.220446049250313e-16,max residual/scale <= 1e-11,True,b4_audit_steps.csv b4_audit_summary.csv
+B4 physical mass,S Godunov N=64 M=512,2.220446049250313e-16,max error <= 1e-11,True,b4_audit_steps.csv b4_audit_summary.csv
+B4 boundary flux and reported mass budget,S Godunov N=64 M=64,0.0,max discrepancy <= 1e-11,True,b4_audit_steps.csv b4_audit_summary.csv
+B4 reconstructed normalized mass residual,S Godunov N=64 M=64,2.220446049250313e-16,max residual/scale <= 1e-11,True,b4_audit_steps.csv b4_audit_summary.csv
+B4 physical mass,S Godunov N=64 M=64,2.220446049250313e-16,max error <= 1e-11,True,b4_audit_steps.csv b4_audit_summary.csv
+"B5 reconstructed batch, median and IQR",GLF N=1024,0.0,max discrepancy <= 1e-12 s,True,b5_batches.csv b5_raw.csv b5_candidates.csv
+"B5 reconstructed batch, median and IQR",GLF N=128,0.0,max discrepancy <= 1e-12 s,True,b5_batches.csv b5_raw.csv b5_candidates.csv
+"B5 reconstructed batch, median and IQR",GLF N=256,0.0,max discrepancy <= 1e-12 s,True,b5_batches.csv b5_raw.csv b5_candidates.csv
+"B5 reconstructed batch, median and IQR",GLF N=512,0.0,max discrepancy <= 1e-12 s,True,b5_batches.csv b5_raw.csv b5_candidates.csv
+"B5 reconstructed batch, median and IQR",GLF N=64,0.0,max discrepancy <= 1e-12 s,True,b5_batches.csv b5_raw.csv b5_candidates.csv
+"B5 reconstructed batch, median and IQR",Godunov N=1024,0.0,max discrepancy <= 1e-12 s,True,b5_batches.csv b5_raw.csv b5_candidates.csv
+"B5 reconstructed batch, median and IQR",Godunov N=128,0.0,max discrepancy <= 1e-12 s,True,b5_batches.csv b5_raw.csv b5_candidates.csv
+"B5 reconstructed batch, median and IQR",Godunov N=256,0.0,max discrepancy <= 1e-12 s,True,b5_batches.csv b5_raw.csv b5_candidates.csv
+"B5 reconstructed batch, median and IQR",Godunov N=512,0.0,max discrepancy <= 1e-12 s,True,b5_batches.csv b5_raw.csv b5_candidates.csv
+"B5 reconstructed batch, median and IQR",Godunov N=64,0.0,max discrepancy <= 1e-12 s,True,b5_batches.csv b5_raw.csv b5_candidates.csv
+B5 first eligible grid and measurements,GLF target=0.003,1024,"first eligible N = 1024, selected row agrees",True,b5_candidates.csv b5_selected.csv
+B5 first eligible grid and measurements,GLF target=0.006,512,"first eligible N = 512, selected row agrees",True,b5_candidates.csv b5_selected.csv
+B5 first eligible grid and measurements,GLF target=0.012,256,"first eligible N = 256, selected row agrees",True,b5_candidates.csv b5_selected.csv
+B5 first eligible grid and measurements,Godunov target=0.003,256,"first eligible N = 256, selected row agrees",True,b5_candidates.csv b5_selected.csv
+B5 first eligible grid and measurements,Godunov target=0.006,128,"first eligible N = 128, selected row agrees",True,b5_candidates.csv b5_selected.csv
+B5 first eligible grid and measurements,Godunov target=0.012,64,"first eligible N = 64, selected row agrees",True,b5_candidates.csv b5_selected.csv

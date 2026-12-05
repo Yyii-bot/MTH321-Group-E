@@ -1,0 +1,80 @@
+﻿check,value,lower,upper,passed,source
+"H2b temporal contamination, all grids/norms",0.04686329617915172,0.0,0.05,True,heat_h2.csv
+H2a FTCS L2h final order,1.0004446376235718,0.9,1.1,True,heat_h2.csv
+H2b FTCS L2h final order,2.0521764243282767,1.85,2.15,True,heat_h2.csv
+H2a FTCS Linf final order,1.0004446376255298,0.9,1.1,True,heat_h2.csv
+H2b FTCS Linf final order,2.0521764243149554,1.85,2.15,True,heat_h2.csv
+H1 FTCS full-grid Linf,0.00013375159956319216,0.0,0.001,True,heat_h1.csv
+H4 FTCS relative error,4.386845957310947e-05,0.0,0.0005,True,heat_h4.csv
+H4 FTCS max_space_error,0.00017538434365315723,0.0,0.00025,True,heat_h4.csv
+H4 FTCS max_time_error,0.0001315158851795432,0.0,0.00025,True,heat_h4.csv
+H4 FTCS sample count,7,7,7,True,heat_h4_samples.csv
+H2a BE L2h final order,0.9995559208837035,0.9,1.1,True,heat_h2.csv
+H2b BE L2h final order,1.9506393086749398,1.85,2.15,True,heat_h2.csv
+H2a BE Linf final order,0.9995559208642907,0.9,1.1,True,heat_h2.csv
+H2b BE Linf final order,1.9506393086854548,1.85,2.15,True,heat_h2.csv
+H1 BE full-grid Linf,0.0006674523358316531,0.0,0.001,True,heat_h1.csv
+H4 BE relative error,0.00030687204887233855,0.0,0.0005,True,heat_h4.csv
+H4 BE max_space_error,0.00017538434365315723,0.0,0.00025,True,heat_h4.csv
+H4 BE max_time_error,0.00013148770525097566,0.0,0.00025,True,heat_h4.csv
+H4 BE sample count,7,7,7,True,heat_h4_samples.csv
+H2a CN L2h final order,1.9999968365930374,1.9,2.1,True,heat_h2.csv
+H2b CN L2h final order,1.999920469565195,1.85,2.15,True,heat_h2.csv
+H2a CN Linf final order,1.9999968131925705,1.9,2.1,True,heat_h2.csv
+H2b CN Linf final order,1.9999204695707717,1.85,2.15,True,heat_h2.csv
+H1 CN full-grid Linf,0.0002671840013660498,0.0,0.001,True,heat_h1.csv
+H4 CN relative error,0.00011494016930474674,0.0,0.0005,True,heat_h4.csv
+H4 CN max_space_error,0.00017538434365315723,0.0,0.00025,True,heat_h4.csv
+H4 CN max_time_error,9.611061211880637e-05,0.0,0.00025,True,heat_h4.csv
+H4 CN sample count,7,7,7,True,heat_h4_samples.csv
+H3a FTCS measured/theoretical gain difference,1.7763568394002505e-15,0.0,1e-10,True,heat_h3a.csv
+H3a BE measured/theoretical gain difference,1.1102230246251565e-16,0.0,1e-10,True,heat_h3a.csv
+H3a CN measured/theoretical gain difference,1.1102230246251565e-16,0.0,1e-10,True,heat_h3a.csv
+H3a FTCS r=0.51 m=1 signed gain,0.9987713653292758,0.99,1.0,True,heat_h3a.csv
+H3a FTCS r=0.51 m=63 signed gain,-1.0387713653292758,-1.1,-1.001,True,heat_h3a.csv
+H3a FTCS r=0.49 m=63 signed gain,-0.958819547081069,-1.0,-0.9,True,heat_h3a.csv
+H3a CN r=5.0 m=63 signed gain,-0.8180822145729069,-1.0,-0.8,True,heat_h3a.csv
+H3a BE r=5.0 m=63 signed gain,0.04764637721334207,0.0,0.05,True,heat_h3a.csv
+H3a BE r=5 m=63 roundoff-disabled ratio steps,10,1,20,True,heat_h3a.csv
+H3a BE maximum positive L2 growth,0.0,0.0,1e-12,True,heat_h3a.csv
+H3a CN maximum positive L2 growth,0.0,0.0,1e-12,True,heat_h3a.csv
+H3b FTCS pulse center beyond positivity threshold,-0.0012067236841359907,-0.00122,-0.00119,True,heat_h3b.csv
+H3b CN r=0.75 minimum,0.0,0.0,0.0,True,heat_h3b.csv
+H3b CN r=10.0 minimum,-0.5635648172430765,-1.0,-0.001,True,heat_h3b.csv
+"B1 hand, constant and consistency cases",0,0,0,True,b1_checks.csv
+B2 RK4 reference rows tagged is_ref=True,0,0,0,True,b2_rk4_reference.csv
+B2 Godunov p_time finest,1.0014440949674817,0.85,1.15,True,b2_temporal.csv
+B2 Godunov p_time RK4 reference difference fraction,3.760127776977126e-09,0.0,0.01,True,b2_temporal.csv
+B2 Godunov p_space finest,0.9899518732500385,0.85,1.15,True,b2_spatial.csv
+B2 Godunov p_space RK4 reference difference fraction,3.760127776977126e-09,0.0,0.01,True,b2_spatial.csv
+B2 Godunov temporal contamination,0.032536782001681926,0.0,0.05,True,b2_spatial.csv
+B3 Godunov shock position error / h,0.07460087952507877,0.0,2.0,True,b3_shocks.csv
+B3 Godunov fitted speed N=256,0.5006762718820245,0.48,0.52,True,b3_fits.csv
+B3 Godunov fitted speed N=512,0.49911327546270307,0.48,0.52,True,b3_fits.csv
+b3_convergence Godunov fine/coarse L1,0.12592215118042802,0.0,0.999999,True,b3_convergence.csv
+b4_convergence Godunov fine/coarse L1,0.2259752558596746,0.0,0.999999,True,b4_convergence.csv
+B5 Godunov first grid for target 0.012,64,64,64,True,b5_selected.csv
+B5 Godunov sample count target 0.012,7,7,7,True,b5_raw.csv
+B5 Godunov first grid for target 0.006,128,128,128,True,b5_selected.csv
+B5 Godunov sample count target 0.006,7,7,7,True,b5_raw.csv
+B5 Godunov first grid for target 0.003,256,256,256,True,b5_selected.csv
+B5 Godunov sample count target 0.003,7,7,7,True,b5_raw.csv
+B2 GLF p_time finest,1.0013817252918855,0.85,1.15,True,b2_temporal.csv
+B2 GLF p_time RK4 reference difference fraction,3.6583017263403236e-09,0.0,0.01,True,b2_temporal.csv
+B2 GLF p_space finest,0.9894772433451186,0.85,1.15,True,b2_spatial.csv
+B2 GLF p_space RK4 reference difference fraction,3.6583017263403236e-09,0.0,0.01,True,b2_spatial.csv
+B2 GLF temporal contamination,0.027558341378391506,0.0,0.05,True,b2_spatial.csv
+B3 GLF shock position error / h,0.10445946387559246,0.0,2.0,True,b3_shocks.csv
+B3 GLF fitted speed N=256,0.4997022162121043,0.48,0.52,True,b3_fits.csv
+B3 GLF fitted speed N=512,0.49987697693032274,0.48,0.52,True,b3_fits.csv
+b3_convergence GLF fine/coarse L1,0.13364554988901958,0.0,0.999999,True,b3_convergence.csv
+b4_convergence GLF fine/coarse L1,0.21305038400615225,0.0,0.999999,True,b4_convergence.csv
+B5 GLF first grid for target 0.012,256,256,256,True,b5_selected.csv
+B5 GLF sample count target 0.012,7,7,7,True,b5_raw.csv
+B5 GLF first grid for target 0.006,512,512,512,True,b5_selected.csv
+B5 GLF sample count target 0.006,7,7,7,True,b5_raw.csv
+B5 GLF first grid for target 0.003,1024,1024,1024,True,b5_selected.csv
+B5 GLF sample count target 0.003,7,7,7,True,b5_raw.csv
+B3 frozen negative control speed,0.0,0.0,1e-12,True,b3_fits.csv
+B4 all invariant audits: failed runs,0,0,0,True,b4_audit_summary.csv
+B4 maximum positive entropy residual,2.740863092043355e-16,0.0,1e-11,True,b4_audit_summary.csv
